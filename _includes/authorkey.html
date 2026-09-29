@@ -1,10 +1,14 @@
 {%- comment -%}
 Keys for include.name: akey_full "surname firstname", akey_init "surname initial",
-akey_isinit true when the first name is only an initial ("J Reimand").
+akey_isinit true when the first name is only initials ("J Reimand", "AT Bahcheli").
 {%- endcomment -%}
 {%- assign _parts = include.name | remove: "*" | remove: "#" | replace: ".", " " | slugify: "latin" | split: "-" -%}
 {%- assign _fn = _parts.first -%}
 {%- assign _ini = _fn | slice: 0 -%}
 {%- assign akey_full = _parts.last | append: " " | append: _fn -%}
 {%- assign akey_init = _parts.last | append: " " | append: _ini -%}
-{%- if _fn.size == 1 -%}{%- assign akey_isinit = true -%}{%- else -%}{%- assign akey_isinit = false -%}{%- endif -%}
+{%- assign _raw0 = include.name | remove: "*" | remove: "#" | split: " " | first -%}
+{%- assign _raw0up = _raw0 | upcase -%}
+{%- if _fn.size == 1 -%}{%- assign akey_isinit = true -%}
+{%- elsif _raw0 == _raw0up and _raw0.size <= 4 -%}{%- assign akey_isinit = true -%}{%- comment -%} "AT Bahcheli" {%- endcomment -%}
+{%- else -%}{%- assign akey_isinit = false -%}{%- endif -%}
