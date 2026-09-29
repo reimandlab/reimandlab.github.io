@@ -118,7 +118,7 @@ section:first-of-type { border-top: 0; }
   padding: 3px 6px; border-radius: 5px; margin-right: 6px; vertical-align: 1px;
   background: var(--line); color: var(--muted);
 }
-.tag.paper, .tag.preprint { background: var(--accent-soft); color: var(--accent); }
+.tag-paper, .tag-preprint { background: var(--accent-soft); color: var(--accent); }
 
 /* ---------- research ---------- */
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
