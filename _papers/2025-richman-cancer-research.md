@@ -4,5 +4,6 @@ authors: ["Cory M Richman", "Alexandra Rasnitsyn", "Borja L Holgado", "Maria Vla
 authors_truncated: true   # Scholar export cut the list; paste the full list and remove this line
 journal: "Cancer Research"
 year: 2025
+doi: 10.1158/0008-5472.CAN-24-3894
 themes: [biomarkers]
 ---

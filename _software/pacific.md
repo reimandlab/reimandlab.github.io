@@ -6,7 +6,7 @@ themes: [biomarkers]
 image: /images/research/PACIFIC_example.jpg
 links:
   github: https://github.com/reimandlab/PACIFIC
-paper: https://aacrjournals.org/mcr/article/23/12/971/767272
+paper: 10.1158/1541-7786.MCR-25-0475
 ---
 PACIFIC (Predict and Analyze Combinations of Interacting Features In Cancer) finds robust interactions between two sets of features, such as driver mutations and immune cell abundance in tumours, that together explain patient survival. It combines repeated subsampling with elastic net regression to select the most frequently chosen interactions, and reports ANOVA p-values that control for main effects and baseline clinical covariates. PACIFIC is an R package.
 

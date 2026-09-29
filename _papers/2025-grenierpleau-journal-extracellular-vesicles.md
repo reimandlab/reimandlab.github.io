@@ -4,5 +4,6 @@ authors: ["Isabelle J Grenier-Pleau", "Christopher J Wells", "Samantha M Holmes"
 authors_truncated: true   # Scholar export cut the list; paste the full list and remove this line
 journal: "Journal of Extracellular Vesicles"
 year: 2025
+doi: 10.1002/jev2.70181
 themes: []
 ---

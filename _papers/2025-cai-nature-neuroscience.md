@@ -4,5 +4,6 @@ authors: ["Yifei Cai", "Iguaracy Pinheiro-de-Sousa", "Mykhaylo Slobodyanyuk", "F
 authors_truncated: true   # Scholar export cut the list; paste the full list and remove this line
 journal: "Nature Neuroscience"
 year: 2025
+doi: 10.1038/s41593-025-01973-8
 themes: [multi-omics]
 ---

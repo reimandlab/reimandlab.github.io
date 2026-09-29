@@ -4,5 +4,6 @@ authors: ["Hyun-Kee Min", "Hongyu Zhao", "Alexander Bahcheli", "Peng Pan", "Jade
 authors_truncated: true   # Scholar export cut the list; paste the full list and remove this line
 journal: "Nature Biomedical Engineering"
 year: 2026
+doi: 10.1038/s41551-025-01487-5
 themes: [biomarkers]
 ---
