@@ -17,7 +17,7 @@ The analysis also revealed a landscape of epigenetic associations with mutationa
 Lastly, we demonstrated that the epigenome-informed models can point out regions with known and putative driver mutations, as epigenomes explain a large fraction of the genomic variation and any regions with over-represented mutations exceeding these machine learning driven predictors. 
 
 
-[![news_CA2M](/images/research/CA2M_overview.png){: width="500px"}](/images/research/CA2M_overview.png)
+[![Overview of epigenetic predictors of mutational processes and signatures in cancer genomes](/images/research/CA2M_overview.png)](/images/research/CA2M_overview.png)
 
 The study was led by our graduate student Oliver Ocsenas of the [Department of Medical Biophysics][MBP]{:target="_blank"} of University of Toronto who recently defended his Master's thesis on the project. 
 

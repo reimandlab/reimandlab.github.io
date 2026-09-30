@@ -73,7 +73,7 @@ home: true
     {%- assign pi = current | where: "role", "pi" | first -%}
     {%- if pi %}
     <div class="pi">
-      {% include avatar.html name=pi.name photo=pi.photo size=140 %}
+      {% include avatar.html name=pi.name photo=pi.photo px=140 %}
       <div>
         <h3>{{ pi.name }}</h3>
         <div class="role">{{ pi.position | default: s.roles.pi }}</div>

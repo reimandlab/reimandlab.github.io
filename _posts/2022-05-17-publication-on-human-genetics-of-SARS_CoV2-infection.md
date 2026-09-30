@@ -11,7 +11,7 @@ tags:
 On our recent proteogenomics study of SARS-CoV-2 infection is now published in [Molecular Systems Biology][MSB_link]{:target="_blank"} (1). We analysed human genetic variation affecting the phosphorylation signaling networks activated in virus infection using our previously developed machine learning approach ([MIMP][MIMP_code]{:target="_blank"}
 (2)). MIMP identified protein-coding variants (SNVs, single nucleotide variants) in human genomes that rewire signaling networks of SARS-CoV-2 infection by altering protein sequence motifs bound by kinases. 
 
-[![news_CPTM](/images/research/CPTM_graphical_abstract.png){: width="500px"}](/images/research/CPTM_graphical_abstract.png)
+[![Graphical abstract: phospho-signalling networks of SARS-CoV-2 infection rewired by genetic variants](/images/research/CPTM_graphical_abstract.png)](/images/research/CPTM_graphical_abstract.png)
 
 These phosphorylation-associated SNVs (pSNVs) are enriched in cellular pathways involved in virus life cycle such as alternative splicing, innate immune response, protein-protein interaction networks of host and virus proteins, as well as pathways involved in human comorbidities of COVID-19 (such as diabetes). We found several pSNVs that associate with severe COVID-19 disease risk and hospitalization, including one variant with a potential protective effect. A subset of pSNVs created binding sites of the TBK1 kinase involved in immune response by replacing motifs of mitotic kinases (MAPKs, CDKs), indicating evolution of defense responses in human genomes. 
 

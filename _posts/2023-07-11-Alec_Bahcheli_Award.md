@@ -1,5 +1,5 @@
 ---
-title: "Award to Alec Bahcheli"
+title: "Ontario Graduate Scholarship 2023–24 to Alec Bahcheli"
 type: award
 short: "Alec Bahcheli awarded an Ontario Graduate Scholarship"
 categories:

@@ -4,9 +4,10 @@
   --surface: #ffffff;
   --text: #16171a;
   --muted: #5c6068;
-  --faint: #8a8e95;
+  --faint: #6b6f76;
   --line: #e7e4df;
   --accent: #d92d2a;
+  --accent-ink: #b3221f;   /* accent text on tinted backgrounds */
   --accent-soft: #fbe9e8;
   --tile: #ffffff;
   --radius: 14px;
@@ -24,6 +25,7 @@
     --faint: #8e9197;
     --line: #2c2d31;
     --accent: #ff5d55;
+    --accent-ink: #ff7b74;
     --accent-soft: #3a1d1c;
     --tile: #f4f2ee;
     color-scheme: dark;
@@ -67,7 +69,8 @@ p { margin: 0 0 1em; }
 .nav a:hover { color: var(--text); background: var(--line); }
 .nav a[aria-current='true'] { color: var(--text); background: var(--accent-soft); }
 @media (max-width: 720px) {
-  html { scroll-padding-top: 116px; }
+  html { scroll-padding-top: 16px; }
+  .site-header { position: static; }
   .site-header .wrap { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 8px; row-gap: 6px; }
   .nav { margin-left: -8px; width: calc(100% + 8px); flex-wrap: wrap; overflow: visible; gap: 2px; }
   .nav a { padding: 5px 8px; font-size: 14px; }
@@ -100,7 +103,7 @@ section:first-of-type { border-top: 0; }
   border: 1px solid var(--line); background: var(--surface); text-decoration: none; font-size: 15px;
 }
 .btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
-.btn.primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { background: var(--accent-ink); border-color: var(--accent-ink); color: #fff; }
 @media (max-width: 880px) { .hero .wrap { grid-template-columns: 1fr; gap: 40px; } }
 
 /* ---------- news ---------- */
@@ -114,23 +117,23 @@ section:first-of-type { border-top: 0; }
 .news a { text-decoration: none; }
 .news a:hover { text-decoration: underline; }
 .tag {
-  display: inline-block; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
+  display: inline-block; font: 500 12px/1 var(--mono); letter-spacing: .04em; text-transform: uppercase;
   padding: 3px 6px; border-radius: 5px; margin-right: 6px; vertical-align: 1px;
   background: var(--line); color: var(--muted);
 }
-.tag-paper, .tag-preprint { background: var(--accent-soft); color: var(--accent); }
+.tag-paper, .tag-preprint { background: var(--accent-soft); color: var(--accent-ink); }
 
 /* ---------- research ---------- */
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 @media (max-width: 880px) { .grid3 { grid-template-columns: 1fr; } }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
-.theme .icon { background: var(--tile); border-radius: 10px; aspect-ratio: 5 / 3; object-fit: contain; width: 100%; margin-bottom: 18px; border: 1px solid var(--line); }
+.theme .icon { max-width: 420px; margin-inline: auto; background: var(--tile); border-radius: 10px; aspect-ratio: 5 / 3; object-fit: contain; width: 100%; margin-bottom: 18px; border: 1px solid var(--line); }
 .theme h3 { font-size: 19px; margin-bottom: 10px; }
 .theme p { color: var(--muted); font-size: 15px; }
 .theme .refs { font-size: 14px; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 4px; }
 .theme .refs div { margin-bottom: 6px; }
-.theme .refs .lbl { font: 500 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--faint); display: block; margin-bottom: 6px; }
-.chip { display: inline-block; font: 13px/1 var(--mono); border: 1px solid var(--line); border-radius: 999px; padding: 5px 9px; margin: 0 4px 4px 0; text-decoration: none; }
+.theme .refs .lbl { font: 500 12px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--faint); display: block; margin-bottom: 6px; }
+.chip { display: inline-block; font: 13px/1 var(--mono); border: 1px solid var(--line); border-radius: 999px; padding: 9px 12px; margin: 0 6px 8px 0; text-decoration: none; }
 
 /* ---------- people ---------- */
 .pi { display: grid; grid-template-columns: 140px 1fr; gap: 28px; align-items: center; margin-bottom: 36px; }
@@ -165,8 +168,7 @@ section:first-of-type { border-top: 0; }
 .pub .links { display: inline-flex; gap: 10px; margin-left: 8px; font: 12.5px var(--mono); }
 .pub .links a { color: var(--muted); }
 .pub .star { color: var(--accent); font-size: 12px; margin-left: 6px; }
-.pub.collab .t { font-weight: 400; }
-.pub.collab { opacity: .82; }
+.pub.collab .t { font-weight: 400; color: var(--muted); }
 .year-group h2, .year-group h3 { font: 500 14px var(--mono); color: var(--faint); margin: 28px 0 4px; }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 24px 0 8px; }
 .filters button {
@@ -193,7 +195,7 @@ section:first-of-type { border-top: 0; }
 .tool p { color: var(--muted); margin: 8px 0 14px; font-size: 15px; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge { font: 12.5px/1 var(--mono); padding: 6px 9px; border-radius: 6px; background: var(--line); text-decoration: none; color: var(--text); }
-.badge:hover { background: var(--accent); color: #fff; }
+.badge:hover { background: var(--accent-ink); color: #fff; }
 
 /* ---------- join / contact ---------- */
 .join .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
@@ -214,3 +216,26 @@ footer { border-top: 1px solid var(--line); padding: 36px 0 48px; color: var(--m
 footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center; }
 footer nav { display: flex; gap: 16px; flex-wrap: wrap; }
 footer a { text-decoration: none; }
+
+/* ---------- accessibility ---------- */
+.skip { position: absolute; left: 12px; top: -48px; z-index: 20; padding: 8px 14px; border-radius: 8px; background: var(--text); color: var(--bg); text-decoration: none; }
+.skip:focus { top: 12px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.pub .links a { padding: 4px 2px; }
+.no-js .filters button { display: none; }
+
+/* dark mode: line-art research icons on a dark tile */
+@media (prefers-color-scheme: dark) {
+  .theme .icon { background: #1f2024; filter: invert(.9) hue-rotate(180deg); }
+  .btn.primary:hover, .badge:hover { color: #111; background: var(--accent); border-color: var(--accent); }
+}
+
+/* ---------- print ---------- */
+@media print {
+  :root { --bg: #fff; --surface: #fff; --text: #000; --muted: #333; --faint: #555; --line: #ccc; }
+  .site-header, .filters, .buttons, footer nav, .skip, .back { display: none !important; }
+  section { padding: 24px 0; }
+  .card, .news-card { border-color: #ccc; }
+  a { color: #000; }
+}

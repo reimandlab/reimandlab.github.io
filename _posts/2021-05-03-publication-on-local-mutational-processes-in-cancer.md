@@ -12,7 +12,7 @@ A new study on local mutational processes in cancer genomes is now published in 
 
 See also: [Tweet Thread][TweetThread]{:target="_blank"} and [OICR News][OICRnews]{:target="_blank"}
 
-[![news_RM2](/images/news/news_RM2.png){: width="500px"}](/images/news/news_RM2.png)
+[![Overview of local mutational processes in regulatory elements of cancer genomes (RM2)](/images/news/news_RM2.png)](/images/news/news_RM2.png)
 
 
 

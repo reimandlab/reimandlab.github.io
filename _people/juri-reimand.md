@@ -3,7 +3,7 @@ name: Jüri Reimand
 role: pi
 position: Principal Investigator
 affiliation: Senior Principal Investigator, OICR · Associate Professor, Department of Molecular Genetics, University of Toronto
-photo: /images/people/juri.png
+photo: /images/people/juri.jpg
 interest: Computational biology, machine learning and cancer genomics.
 links:
   scholar: https://scholar.google.com/citations?user=MFByBqwAAAAJ&hl=en
