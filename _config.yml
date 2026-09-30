@@ -42,3 +42,5 @@ exclude:            # note: this list replaces Jekyll's defaults
   - scripts/
   - vendor/
   - citations
+  - Friday_notes_*.txt   # private notes kept in the repo folder
+  - "*.bib"
