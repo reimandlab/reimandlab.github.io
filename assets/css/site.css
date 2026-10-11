@@ -201,6 +201,7 @@ section:first-of-type { border-top: 0; }
 .join .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
 .join p { font-size: 16.5px; }
 .join address { font-style: normal; color: var(--muted); line-height: 1.7; }
+.join .directions { color: var(--muted); font-size: 15px; line-height: 1.6; margin-top: 8px; }
 @media (max-width: 760px) { .join .wrap { grid-template-columns: 1fr; } }
 
 /* ---------- pages & prose ---------- */
