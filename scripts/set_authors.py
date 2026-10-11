@@ -16,7 +16,7 @@ def parse(text):
     out = []
     for n in names:
         n = re.sub(r'[\s\d†‡§¶,]+$', '', n).strip()       # trailing affiliation numbers
-        n = n.replace('.', ' ')
+        n = n.replace('.', ' ').replace('#', ' ').replace('*', ' ')   # journal footnote symbols
         n = re.sub(r'\s+', ' ', n).strip()
         # join runs of single-letter initials: "Kevin C L Cheng" -> "Kevin CL Cheng"
         merged = []
