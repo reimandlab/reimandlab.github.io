@@ -1,5 +1,5 @@
 {%- comment -%}
-include.authors (array; * co-first, # co-corresponding), include.max, include.truncated, include.unbold; needs labkeys.html.
+include.authors (array; * co-first, # co-corresponding — shown only when a lab member shares that mark), include.max, include.truncated, include.unbold; needs labkeys.html.
 Long lists show the first (max-3) and last 2 names; from the middle, lab members and
 marked (*, #) authors are always kept, with "…" for each run of skipped names.
 {%- endcomment -%}
@@ -8,11 +8,22 @@ marked (*, #) authors are always kept, with "…" for each run of skipped names.
 {%- assign _head = _max | minus: 3 -%}
 {%- assign _tail = _n | minus: 2 -%}
 {%- assign _skipping = false -%}
+{%- comment -%} Show * / # marks only if at least one author with that mark is a lab member {%- endcomment -%}
+{%- assign _show_star = false -%}{%- assign _show_hash = false -%}
+{%- for a in include.authors -%}
+  {%- if a contains "*" or a contains "#" -%}
+    {%- assign _c = a | remove: "*" | remove: "#" -%}
+    {%- include islab.html name=_c -%}
+    {%- if include.unbold contains _c -%}{%- assign islab = false -%}{%- endif -%}
+    {%- if islab and a contains "*" -%}{%- assign _show_star = true -%}{%- endif -%}
+    {%- if islab and a contains "#" -%}{%- assign _show_hash = true -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
 <div class="a">
 {%- for a in include.authors -%}
   {%- assign _i = forloop.index -%}
   {%- assign _clean = a | remove: "*" | remove: "#" -%}
-  {%- capture _marks -%}{% if a contains "*" %}*{% endif %}{% if a contains "#" %}#{% endif %}{%- endcapture -%}
+  {%- capture _marks -%}{% if _show_star and a contains "*" %}*{% endif %}{% if _show_hash and a contains "#" %}#{% endif %}{%- endcapture -%}
   {%- include islab.html name=_clean -%}
   {%- if include.unbold contains _clean -%}{%- assign islab = false -%}{%- endif -%}
   {%- assign _show = true -%}
