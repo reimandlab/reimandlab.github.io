@@ -1,5 +1,5 @@
 ---
-name: Michael Slobodyanyuk
+name: Mykhaylo Slobodyanyuk
 role: phd
 status: alumni
 program: Medical Biophysics
