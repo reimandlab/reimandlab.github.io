@@ -15,7 +15,7 @@ def parse(text):
         names = [n.strip(' *-•\t') for n in text.split(',')]
     out = []
     for n in names:
-        n = re.sub(r'[\d†‡§¶]+$', '', n).strip()          # trailing affiliation marks
+        n = re.sub(r'[\s\d†‡§¶,]+$', '', n).strip()       # trailing affiliation numbers
         n = n.replace('.', ' ')
         n = re.sub(r'\s+', ' ', n).strip()
         # join runs of single-letter initials: "Kevin C L Cheng" -> "Kevin CL Cheng"
