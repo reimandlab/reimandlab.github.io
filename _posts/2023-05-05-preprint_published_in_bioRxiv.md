@@ -1,5 +1,6 @@
 ---
 title: "New preprint: Pan-cancer analysis of the ion permeome reveals functional regulators of glioblastoma aggression"
+permalink: /news/ion-permeome-preprint/
 type: preprint
 short: "Preprint on the ion permeome in glioblastoma"
 categories:

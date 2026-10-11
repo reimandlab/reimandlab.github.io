@@ -15,7 +15,7 @@ On our recent proteogenomics study of SARS-CoV-2 infection is now published in [
 
 These phosphorylation-associated SNVs (pSNVs) are enriched in cellular pathways involved in virus life cycle such as alternative splicing, innate immune response, protein-protein interaction networks of host and virus proteins, as well as pathways involved in human comorbidities of COVID-19 (such as diabetes). We found several pSNVs that associate with severe COVID-19 disease risk and hospitalization, including one variant with a potential protective effect. A subset of pSNVs created binding sites of the TBK1 kinase involved in immune response by replacing motifs of mitotic kinases (MAPKs, CDKs), indicating evolution of defense responses in human genomes. 
 
-The study was co-led by two members our lab: Diogo Pellegrina, a postdoctoral researcher, and Alec Bahcheli, a graduate student of the [Molecular Genetics Department][MoGen]{:target="_blank"} of University of Toronto.
+The study was co-led by two members of our lab: Diogo Pellegrina, a postdoctoral researcher, and Alec Bahcheli, a graduate student of the [Molecular Genetics Department][MoGen]{:target="_blank"} of University of Toronto.
 
 (1) Human phospho‐signaling networks of SARS‐CoV‐2 infection are rewired by population genetic variants.
 **Diogo Pellegrina**\*, **Alexander T Bahcheli**\*, Michal Krassowski, **Jüri Reimand**. (2022) Molecular Systems Biology 18 (5), e10823. [paper][MSB_link]{:target="_blank"}

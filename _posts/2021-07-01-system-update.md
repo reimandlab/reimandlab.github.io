@@ -1,5 +1,5 @@
 ---
-title: "system update"
+title: "Jüri Reimand promoted to Associate Professor and Investigator II"
 type: update
 short: "Jüri Reimand promoted to Associate Professor (UofT) and Investigator II (OICR)"
 categories:

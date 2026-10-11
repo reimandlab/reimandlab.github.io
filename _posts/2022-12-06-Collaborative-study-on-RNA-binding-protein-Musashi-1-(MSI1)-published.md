@@ -1,5 +1,5 @@
 ---
-title: "Collaborative study on RNA-binding protein Musashi-1(MSI1) published"
+title: "Collaborative study on RNA-binding protein Musashi-1 (MSI1) published"
 type: paper
 short: "Collaborative study on MSI1 in medulloblastoma in Nature Communications"
 categories:

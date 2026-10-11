@@ -25,7 +25,6 @@
   <div class="j"><i>{{ p.journal }}</i> {{ p.year }}
     <span class="links">
       {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}">doi</a>{% endif -%}
-      {%- if p.pmid %}<a href="https://pubmed.ncbi.nlm.nih.gov/{{ p.pmid }}/">pubmed</a>{% endif -%}
       {%- if p.preprint and p.type != 'preprint' %}<a href="{{ p.preprint }}">preprint</a>{% endif -%}
       {%- if p.code %}<a href="{{ p.code }}">code</a>{% endif -%}
     </span>
