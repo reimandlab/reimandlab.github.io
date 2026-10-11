@@ -154,30 +154,31 @@ home: true
   </div>
 </section>
 
-<!-- Join & contact -->
+<!-- Contact (with Join us) -->
 {%- assign eparts = s.contact.email | split: "@" -%}
-<section id="join" class="join">
+<section id="contact" class="contact">
   <div class="wrap">
-    <div>
-      <div class="kicker">Join us</div>
-      <h2 style="font-size:28px;margin-bottom:16px">Open positions</h2>
-      <p>{{ s.join }}</p>
-      <div class="buttons">
-        <a class="btn primary js-email" href="#contact" data-u="{{ eparts[0] }}" data-d="{{ eparts[1] }}">Email Jüri</a>
-        {%- for p in s.programs %}<a class="btn" href="{{ p.url }}">{{ p.name }}</a>{% endfor %}
+    <div class="section-head"><div><div class="kicker">Contact</div><h2>Get in touch</h2></div></div>
+    <div class="contact-grid">
+      <div>
+        <address>
+          {%- for l in s.contact.address %}{{ l }}<br>{% endfor %}
+          <a class="js-email" href="#contact" data-u="{{ eparts[0] }}" data-d="{{ eparts[1] }}">{{ eparts[0] }} -@- {{ eparts[1] }}</a><br>
+          <a href="{{ s.contact.map }}">Map</a>
+        </address>
+        {%- if s.contact.directions %}
+        <h3>Finding us</h3>
+        <p class="directions">{{ s.contact.directions }}</p>
+        {%- endif %}
       </div>
-    </div>
-    <div id="contact">
-      <div class="kicker">Contact</div>
-      <address>
-        {%- for l in s.contact.address %}{{ l }}<br>{% endfor %}
-        <a class="js-email" href="#contact" data-u="{{ eparts[0] }}" data-d="{{ eparts[1] }}">{{ eparts[0] }} -@- {{ eparts[1] }}</a><br>
-        <a href="{{ s.contact.map }}">Map</a>
-      </address>
-      {%- if s.contact.directions %}
-      <div class="kicker" style="margin-top:24px">Finding us</div>
-      <p class="directions">{{ s.contact.directions }}</p>
-      {%- endif %}
+      <div id="join">
+        <h3>Join us</h3>
+        <p>{{ s.join }}</p>
+        <div class="buttons">
+          <a class="btn primary js-email" href="#contact" data-u="{{ eparts[0] }}" data-d="{{ eparts[1] }}">Email Jüri</a>
+          {%- for p in s.programs %}<a class="btn" href="{{ p.url }}">{{ p.name }}</a>{% endfor %}
+        </div>
+      </div>
     </div>
   </div>
 </section>

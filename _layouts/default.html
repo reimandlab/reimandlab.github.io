@@ -30,7 +30,7 @@
     <div class="wrap">
       <a class="brand" href="{{ '/' | relative_url }}"><img class="logo" src="{{ '/images/logo.png' | relative_url }}" alt="" width="28" height="28"><span>{{ s.name }}</span></a>
       <nav class="nav" aria-label="Main">
-        {%- assign nav = "News:news,Research:research,People:people,Publications:publications,Software:software,Join:join" | split: "," -%}
+        {%- assign nav = "News:news,Research:research,People:people,Publications:publications,Software:software,Contact:contact" | split: "," -%}
         {%- for item in nav -%}{%- assign kv = item | split: ":" %}
         <a href="{{ '/' | relative_url }}#{{ kv[1] }}" data-spy="{{ kv[1] }}">{{ kv[0] }}</a>
         {%- endfor %}

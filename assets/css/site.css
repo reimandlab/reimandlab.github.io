@@ -198,11 +198,13 @@ section:first-of-type { border-top: 0; }
 .badge:hover { background: var(--accent-ink); color: #fff; }
 
 /* ---------- join / contact ---------- */
-.join .wrap { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; }
-.join p { font-size: 16.5px; }
-.join address { font-style: normal; color: var(--muted); line-height: 1.7; }
-.join .directions { color: var(--muted); font-size: 15px; line-height: 1.6; margin-top: 8px; }
-@media (max-width: 760px) { .join .wrap { grid-template-columns: 1fr; } }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.contact h3 { font-size: 18px; margin: 28px 0 8px; }
+.contact-grid > div > h3:first-child { margin-top: 0; }
+.contact address { font-style: normal; color: var(--muted); line-height: 1.7; }
+.contact .directions { color: var(--muted); font-size: 15px; line-height: 1.6; }
+.contact p { font-size: 16px; }
+@media (max-width: 760px) { .contact-grid { grid-template-columns: 1fr; } }
 
 /* ---------- pages & prose ---------- */
 .page { padding: 56px 0 80px; }
