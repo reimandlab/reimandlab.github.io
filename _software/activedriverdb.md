@@ -2,10 +2,10 @@
 title: ActiveDriverDB
 tagline: Database of human genetic variation at protein modification sites.
 order: 4
+archived: "The web server was retired in May 2026; code and data remain on GitHub."
 themes: [multi-omics]
 image: /images/research/ActiveDriverDB_overview.png
 links:
-  web: https://activedriverdb.org/
   github: https://github.com/reimandlab/ActiveDriverDB
 paper: 10.1093/nar/gkx973
 ---

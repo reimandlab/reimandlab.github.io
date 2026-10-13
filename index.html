@@ -145,6 +145,7 @@ home: true
         <h3><a href="{{ t.url | relative_url }}">{{ t.title }}</a></h3>
         <p>{{ t.tagline }}</p>
         <div class="badges">
+          {%- if t.archived %}<span class="badge archived" title="{{ t.archived }}">Archived</span>{% endif -%}
           {%- for l in t.links %}{% assign lk = l[0] %}<a class="badge" href="{{ l[1] }}">{{ s.link_labels[lk] | default: lk }}</a>{% endfor -%}
           {%- if t.paper %}<a class="badge" href="{% if t.paper contains '://' %}{{ t.paper }}{% else %}https://doi.org/{{ t.paper }}{% endif %}">Paper</a>{% endif -%}
         </div>

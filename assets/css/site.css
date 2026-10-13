@@ -196,6 +196,8 @@ section:first-of-type { border-top: 0; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge { font: 12.5px/1 var(--mono); padding: 6px 9px; border-radius: 6px; background: var(--line); text-decoration: none; color: var(--text); }
 .badge:hover { background: var(--accent-ink); color: #fff; }
+.badge.archived, .badge.archived:hover { background: transparent; border: 1px solid var(--muted, #888); color: var(--muted, #888); cursor: default; }
+.archived-note { margin: 12px 0 0; color: var(--muted, #888); }
 
 /* ---------- join / contact ---------- */
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
