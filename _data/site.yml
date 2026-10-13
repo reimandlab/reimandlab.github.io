@@ -48,11 +48,14 @@ roles:
   msc: MSc Student
   student: Research Student
   undergrad: Undergraduate Student
+  coop: Co-op Student
+  gsoc: Google Summer of Code Student
+  bioinformatician: Bioinformatician
   visitor: Visiting Researcher
 graduates:   # alumni who completed a degree in the lab: set graduated: phd or msc in their _people file
   phd: PhD graduate
   msc: MSc graduate
-role_order: [pi, postdoc, staff, phd, msc, student, undergrad, contributor, visitor]
+role_order: [pi, postdoc, staff, bioinformatician, phd, msc, student, undergrad, coop, gsoc, contributor, visitor]
 lab_start: 2015   # papers before this year are listed as earlier work
 themes:
   drivers: Drivers & passengers

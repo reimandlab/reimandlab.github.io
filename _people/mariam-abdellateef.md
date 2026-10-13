@@ -1,5 +1,5 @@
 ---
 name: Mariam Abdellateef
-role: undergrad
+role: coop
 status: alumni
 ---

@@ -1,5 +1,5 @@
 ---
 name: Hyoeun Choi
-role: undergrad
+role: coop
 status: alumni
 ---
