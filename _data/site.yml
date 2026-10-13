@@ -47,8 +47,9 @@ roles:
   phd: PhD Student
   msc: MSc Student
   student: Research Student
+  undergrad: Undergraduate Student
   visitor: Visiting Researcher
-role_order: [pi, postdoc, staff, phd, msc, student, contributor, visitor]
+role_order: [pi, postdoc, staff, phd, msc, student, undergrad, contributor, visitor]
 lab_start: 2015   # papers before this year are listed as earlier work
 themes:
   drivers: Drivers & passengers
