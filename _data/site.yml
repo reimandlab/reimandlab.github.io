@@ -49,6 +49,9 @@ roles:
   student: Research Student
   undergrad: Undergraduate Student
   visitor: Visiting Researcher
+graduates:   # alumni who completed a degree in the lab: set graduated: phd or msc in their _people file
+  phd: PhD graduate
+  msc: MSc graduate
 role_order: [pi, postdoc, staff, phd, msc, student, undergrad, contributor, visitor]
 lab_start: 2015   # papers before this year are listed as earlier work
 themes:

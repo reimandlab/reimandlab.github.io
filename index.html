@@ -107,7 +107,8 @@ home: true
       <h3>Alumni</h3>
       <ul>
         {%- for p in alumni %}
-        {%- capture det -%}{% if p.role %}{{ s.roles[p.role] }}{% endif %}{% if p.years %}{% if p.role %} · {% endif %}{{ p.years }}{% endif %}{% if p.now %}{% if p.role or p.years %} · {% endif %}now {{ p.now }}{% endif %}{%- endcapture -%}
+        {%- if p.graduated %}{% assign lbl = s.graduates[p.graduated] %}{% elsif p.role %}{% assign lbl = s.roles[p.role] %}{% else %}{% assign lbl = nil %}{% endif -%}
+        {%- capture det -%}{% if lbl %}{{ lbl }}{% endif %}{% if p.years %}{% if lbl %} · {% endif %}{{ p.years }}{% endif %}{% if p.now %}{% if lbl or p.years %} · {% endif %}now {{ p.now }}{% endif %}{%- endcapture -%}
         <li>{{ p.name }}{% if det != "" %}<span class="det"> — {{ det }}</span>{% endif %}</li>
         {%- endfor %}
       </ul>
