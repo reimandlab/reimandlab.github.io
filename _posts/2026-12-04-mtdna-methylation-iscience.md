@@ -4,7 +4,7 @@ type: paper
 short: "Collaborative paper in iScience: apparent mitochondrial DNA methylation signals are consistent with technical artifacts"
 ---
 
-"Multi-platform reassessment of human mitochondrial DNA methylation reveals signals consistent with technical artifacts" is published in iScience. In this collaborative study led by Salman Basrai with Sagi Abelson, Jared Simpson and colleagues at OICR and Toronto, we re-examined whether human mitochondrial DNA (mtDNA) carries cytosine methylation, a long-debated question. Key findings:
+"Multi-platform reassessment of human mitochondrial DNA methylation reveals signals consistent with technical artifacts" is published in iScience. In this collaborative study led by Salman Basrai and Sagi Abelson at OICR, we re-examined whether human mitochondrial DNA (mtDNA) carries cytosine methylation, a long-debated question. Key findings:
 
 - Across sequencing platforms and tissues, the apparent mtDNA methylation signals match the technical background.
 - Nuclear-embedded copies of mitochondrial sequences can confound measurements of both cytosine methylation and hydroxymethylation in mtDNA.
